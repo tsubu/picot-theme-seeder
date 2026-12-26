@@ -23,3 +23,4 @@ messages.mo
 *.pot
 *.po~
 *.mo.bak
+.github
