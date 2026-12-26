@@ -31,6 +31,7 @@
           "features.generateParts": true,
           "features.generateStyleVariations": true,
           "features.generateScss": true,
+          "features.registerIconCollection": true,
           "templates.index": true,
           "templates.home": true,
           "templates.single": true,
@@ -61,6 +62,7 @@
           "features.generateParts": true,
           "features.generateScss": true,
           "features.generateStyleVariations": true,
+          "features.registerIconCollection": true,
           "templates.index": true,
           "templates.frontPage": true,
           "templates.page": true,
@@ -75,7 +77,8 @@
           "patterns.testimonials": true,
           "patterns.cta": true,
           "patterns.contact": true,
-          "patterns.faq": true
+          "patterns.faq": true,
+          "patterns.tabs": true
         }
       }
     },
@@ -91,6 +94,7 @@
           "features.generateParts": true,
           "features.generateScss": true,
           "features.generateStyleVariations": true,
+          "features.registerIconCollection": true,
           "templates.index": true,
           "templates.frontPage": true,
           "templates.page": true,
@@ -111,7 +115,8 @@
           "patterns.team": true,
           "patterns.stats": true,
           "patterns.logos": true,
-          "patterns.contact": true
+          "patterns.contact": true,
+          "patterns.tabs": true
         }
       }
     },
@@ -127,6 +132,7 @@
           "features.generateParts": true,
           "features.generateScss": true,
           "features.generateStyleVariations": true,
+          "features.registerIconCollection": true,
           "templates.index": true,
           "templates.page": true,
           "templates.single": true,
@@ -144,7 +150,8 @@
           "patterns.about": true,
           "patterns.textImage": true,
           "patterns.gallery": true,
-          "patterns.contact": true
+          "patterns.contact": true,
+          "patterns.tabs": true
         }
       }
     },
@@ -160,6 +167,7 @@
           "features.generateParts": true,
           "features.generateScss": true,
           "features.generateStyleVariations": true,
+          "features.registerIconCollection": true,
           "templates.index": true,
           "templates.frontPage": true,
           "templates.home": true,
@@ -199,7 +207,9 @@
           "patterns.latestPosts": true,
           "patterns.faq": true,
           "patterns.contact": true,
-          "patterns.newsletter": true
+          "patterns.newsletter": true,
+          "patterns.tabs": true,
+          "patterns.playlist": true
         }
       }
     }

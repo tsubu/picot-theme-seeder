@@ -548,6 +548,12 @@ class Picotse_Block_Generator
         if (is_wp_error($vendor_result)) {
             return $vendor_result;
         }
+        if (! empty($selection['features.registerIconCollection'])) {
+            $icons_result = Picotse_Theme_Icons::copy_to_theme($theme_dir);
+            if (is_wp_error($icons_result)) {
+                return $icons_result;
+            }
+        }
         $result = $this->write_file($theme_dir . '/assets/js/animate-init.js', Picotse_Animejs::get_init_js());
         if (is_wp_error($result)) {
             return $result;
@@ -1268,6 +1274,16 @@ class Picotse_Block_Generator
                                     'text' => '#16181d',
                                 ),
                             ),
+                            ':focus' => array(
+                                'color' => array(
+                                    'text' => '#16181d',
+                                ),
+                            ),
+                            ':active' => array(
+                                'color' => array(
+                                    'text' => '#16181d',
+                                ),
+                            ),
                         ),
                     ),
                 ),
@@ -1356,7 +1372,8 @@ class Picotse_Block_Generator
 
     /**
      * Theme functions.php: registers the custom template part areas used by
-     * the selected parts, and a pattern category named after the theme.
+     * the selected parts, a pattern category named after the theme, and
+     * optional WordPress 7.1 SVG icon collections.
      * Returns '' when neither is needed.
      *
      * @param string $theme_slug Theme slug.
@@ -1380,6 +1397,10 @@ class Picotse_Block_Generator
 
         $sections[] = $bootstrap_php;
         $sections[] = $this->get_copyright_shortcode_php($func_prefix);
+
+        if (! empty($selection['features.registerIconCollection'])) {
+            $sections[] = Picotse_Theme_Icons::get_register_php($theme_slug, $theme_name, $func_prefix);
+        }
 
         // Custom template part areas (only when parts are generated).
         if (! empty($selection['features.generateParts'])) {
@@ -3117,7 +3138,7 @@ JS;
     <h2 class="wp-block-heading">Related posts</h2>
     <!-- /wp:heading -->
 
-    <!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false}} -->
+    <!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false,"excludeCurrent":true}} -->
     <div class="wp-block-query">
         <!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
         <!-- wp:post-featured-image {"isLink":true} /-->
@@ -5133,6 +5154,8 @@ JS;
             'patterns.logos'        => 'logos.php',
             'patterns.latestPosts'  => 'latest-posts.php',
             'patterns.textImage'    => 'text-image.php',
+            'patterns.tabs'         => 'tabs.php',
+            'patterns.playlist'     => 'playlist.php',
         );
 
         foreach ($map as $key => $file) {

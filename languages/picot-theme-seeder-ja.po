@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Picot Theme Seeder 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/tsubu/picot-theme-seeder/issues\n"
-"POT-Creation-Date: 2026-07-01 05:35+0900\n"
-"PO-Revision-Date: 2026-07-25 12:46+0000\n"
+"POT-Creation-Date: 2026-09-19 16:10+0900\n"
+"PO-Revision-Date: 2026-09-19 07:19+0000\n"
 "Last-Translator: PICOT\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: cursor ja style-guide fix\n"
+"X-Generator: picot-theme-seeder ja build\n"
 
 #: admin/views/main.php includes/class-pts-admin.php
 msgid "Picot Theme Seeder"
@@ -79,7 +79,7 @@ msgstr "1カラム (メインコンテンツのみ)"
 
 #: admin/views/partials/block-layout-mode-fields.php
 msgid "2 columns (main content + sidebar)"
-msgstr "2カラム (メインコンテンツ + サイドバー)"
+msgstr "2カラム (メインコンテンツとサイドバー)"
 
 #: admin/views/partials/block-wizard.php
 #: admin/views/partials/classic-wizard.php
@@ -169,7 +169,17 @@ msgstr "SCSS ソースを生成 (assets/scss + package.json)"
 
 #: admin/views/partials/block-wizard.php
 msgid "Generate Style Variations (styles/ — Dark, Natural, Vivid)"
-msgstr "スタイルバリエーションを生成 (styles/ — ダーク・ナチュラル・ビビッド)"
+msgstr "スタイルバリエーションを生成 (styles/ - ダーク、ナチュラル、ビビッド)"
+
+#: admin/views/partials/block-wizard.php
+msgid "Register SVG icon collection (WordPress 7.1+)"
+msgstr "SVG アイコンコレクションを登録 (WordPress 7.1以降)"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Adds check, arrow, and star icons via wp_register_icon_collection() for the "
+"Icon block."
+msgstr "wp_register_icon_collection () でチェック、矢印、星アイコンを登録し、アイコンブロックで使えます。"
 
 #: admin/views/partials/block-wizard.php
 #: admin/views/partials/classic-wizard.php
@@ -193,7 +203,7 @@ msgid ""
 "Reusable regions in the parts/ folder (header, footer, etc.). Referenced "
 "from templates with the template-part block."
 msgstr ""
-"parts/ フォルダーの共通領域 (ヘッダー・フッターなど) です。各テンプレートから template-part ブロックで読み込みます。"
+"parts/ フォルダーの共通領域 (ヘッダー、フッターなど) です。各テンプレートから template-part ブロックで読み込みます。"
 
 #: admin/views/partials/block-wizard.php
 msgid "Basic Template Parts Set"
@@ -213,7 +223,7 @@ msgstr "拡張レイアウトパーツセット"
 msgid ""
 "Common site layout variations: more headers and footers, sidebars, post "
 "grids, author box, and more."
-msgstr "よく使われるサイトレイアウト集。ヘッダー・フッターの各種バリエーション、サイドバー、投稿グリッド、著者ボックスなどをまとめて追加できます。"
+msgstr "よく使われるサイトレイアウト集。ヘッダー、フッターの各種バリエーション、サイドバー、投稿グリッド、著者ボックスなどをまとめて追加できます。"
 
 #: admin/views/partials/block-wizard.php
 msgid "Japanese LP Parts Set"
@@ -225,7 +235,7 @@ msgid ""
 "checklist, reasons, customer voices, pricing, FAQ, conversion area, and more"
 " (Japanese placeholder text)."
 msgstr ""
-"日本のサイトで定番の LP 構成セクション。ファーストビュー・お悩みチェック・選ばれる理由・お客様の声・料金・FAQ・CV エリアなど "
+"日本のサイトで定番の LP 構成セクション。ファーストビュー、お悩みチェック、選ばれる理由、お客様の声、料金、FAQ、CV エリアなど "
 "(日本語のダミーテキスト入り)。"
 
 #: admin/views/partials/block-wizard.php
@@ -238,7 +248,7 @@ msgid ""
 "sale banner, coupon, double pricing, reviews, specs, gift wrapping, "
 "shipping, and more (Japanese placeholder text)."
 msgstr ""
-"楽天などの日本の EC サイトで定番の商品紹介 LP セクション。セール帯・クーポン・二重価格・レビュー・商品仕様・ギフト対応・配送案内など "
+"楽天などの日本の EC サイトで定番の商品紹介 LP セクション。セール帯、クーポン、二重価格、レビュー、商品仕様、ギフト対応、配送案内など "
 "(日本語のダミーテキスト入り)。"
 
 #: admin/views/partials/block-wizard.php
@@ -251,7 +261,7 @@ msgid ""
 "stats, steps, table, accordion, and more (Japanese placeholder text and "
 "empty image placeholders)."
 msgstr ""
-"よく使う定番ページレイアウト集。テキストと画像・カードグリッド・ギャラリー・沿革・チーム紹介・数値・ステップ・表組み・アコーディオンなど "
+"よく使う定番ページレイアウト集。テキストと画像、カードグリッド、ギャラリー、沿革、チーム紹介、数値、ステップ、表組み、アコーディオンなど "
 "(日本語ダミーテキストと画像プレースホルダー入り)。"
 
 #: admin/views/partials/block-wizard.php
@@ -296,7 +306,11 @@ msgstr "背景: 背景画像"
 
 #: admin/views/partials/block-wizard.php
 msgid "Background: Size / Position / Repeat"
-msgstr "背景: サイズ・位置・繰り返し"
+msgstr "背景: サイズ、位置、繰り返し"
+
+#: admin/views/partials/block-wizard.php
+msgid "Background: Gradient (WordPress 7.1+)"
+msgstr "背景: グラデーション (WordPress 7.1以降)"
 
 #: admin/views/partials/block-wizard.php
 msgid "Border: Color"
@@ -327,12 +341,20 @@ msgid "Dimensions: Min Height"
 msgstr "サイズ: 最小高さ"
 
 #: admin/views/partials/block-wizard.php
+msgid "Dimensions: Min Width (WordPress 7.1+)"
+msgstr "サイズ: 最小幅 (WordPress 7.1以降)"
+
+#: admin/views/partials/block-wizard.php
 msgid "Dimensions: Width"
 msgstr "サイズ: 幅"
 
 #: admin/views/partials/block-wizard.php
 msgid "Position: Sticky"
 msgstr "配置: スティッキー"
+
+#: admin/views/partials/block-wizard.php
+msgid "Block Visibility: Allow Editing (WordPress 7.1+)"
+msgstr "ブロックの表示 / 非表示: 編集を許可 (WordPress 7.1以降)"
 
 #: admin/views/partials/block-wizard.php
 msgid "Shadow: Default Presets"
@@ -481,6 +503,82 @@ msgid ""
 msgstr "styles.elements で select とテキスト入力のデフォルトスタイルを設定します (WordPress 6.9以降)。"
 
 #: admin/views/partials/block-wizard.php
+msgid "WordPress 7.1+ (theme.json)"
+msgstr "WordPress 7.1以降 (theme.json)"
+
+#: admin/views/partials/block-wizard.php
+msgid "Custom viewport breakpoints (settings.viewport)"
+msgstr "カスタムビューポートのブレークポイント (settings.viewport)"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Mobile and tablet breakpoints used by responsive block styles and block "
+"visibility (WordPress 7.1+)."
+msgstr ""
+"レスポンシブなブロックスタイルとブロックの表示 / 非表示で使うモバイル、タブレットのブレークポイントです (WordPress 7.1以降)。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Mobile breakpoint"
+msgstr "モバイルのブレークポイント"
+
+#: admin/views/partials/block-wizard.php
+msgid "Max width for the mobile viewport. Use px, em, or rem (default 480px)."
+msgstr "モバイルビューポートの最大幅です。px、em、rem が使えます (初期値480px)。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Tablet breakpoint"
+msgstr "タブレットのブレークポイント"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Max width for the tablet viewport. Must be larger than mobile (default "
+"782px)."
+msgstr "タブレットビューポートの最大幅です。モバイルより大きい値にしてください (初期値782px)。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Responsive heading sizes (@mobile)"
+msgstr "見出しのレスポンシブサイズ (@mobile)"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Smaller H1–H3 font sizes on mobile via theme.json viewport styles, without "
+"custom CSS."
+msgstr "カスタム CSS なしで、theme.json のビューポートスタイルによりモバイルで H1〜H3を小さくします。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Button and link interaction states (:focus, :active)"
+msgstr "ボタンとリンクのインタラクション状態 (:focus、:active)"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Focus, focus-visible, and active styles for buttons and links in Global "
+"Styles (WordPress 7.1+)."
+msgstr ""
+"グローバルスタイルでボタンとリンクのフォーカス、focus-visible、アクティブ状態を設定します (WordPress 7.1以降)。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Current navigation item styles"
+msgstr "現在のナビゲーション項目のスタイル"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Highlight the current menu item through styles.blocks.core/navigation-"
+"link.-current."
+msgstr "styles.blocks.core/navigation-link.-current で現在のメニュー項目を強調します。"
+
+#: admin/views/partials/block-wizard.php
+msgid "Heading text shadow"
+msgstr "見出しのテキストシャドウ"
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Subtle text-shadow on headings via styles.typography.textShadow (theme.json "
+"only in 7.1)."
+msgstr ""
+"styles.typography.textShadow で見出しに控えめな text-shadow を付けます (7.1では theme.json "
+"のみ)。"
+
+#: admin/views/partials/block-wizard.php
 msgid "Brand Colors"
 msgstr "ブランドカラー"
 
@@ -595,7 +693,7 @@ msgid ""
 "Width and spacing tokens written to :root CSS variables. Classic themes use "
 "them in style.css; block themes also map content/wide sizes to theme.json."
 msgstr ""
-"幅・余白のトークンを :root の CSS 変数として出力します。クラシックテーマは style.css、ブロックテーマは theme.json の "
+"幅、余白のトークンを :root の CSS 変数として出力します。クラシックテーマは style.css、ブロックテーマは theme.json の "
 "content / wide 幅にも反映されます。"
 
 #: admin/views/partials/root-layout-fields.php
@@ -604,7 +702,7 @@ msgstr "サイト最大幅"
 
 #: admin/views/partials/root-layout-fields.php
 msgid "Maximum width of the site shell (header, main, footer)."
-msgstr "ヘッダー・メイン・フッターを包むサイト全体の最大幅です。"
+msgstr "ヘッダー、メイン、フッターを包むサイト全体の最大幅です。"
 
 #: admin/views/partials/root-layout-fields.php
 msgid "Content width"
@@ -766,11 +864,11 @@ msgstr "テーマ名とスラッグを入力してください。"
 
 #: includes/class-pts-admin.php
 msgid "Generating..."
-msgstr "生成中..."
+msgstr "生成中 ..."
 
 #: includes/class-pts-admin.php
 msgid "Error: "
-msgstr "エラー:"
+msgstr "エラー: "
 
 #: includes/class-pts-admin.php
 msgid "Unknown error"
@@ -804,7 +902,7 @@ msgstr "フロントページ"
 msgid ""
 "Site front landing page (hero, features, latest posts, CTA). Always wins on "
 "the front page, regardless of Reading settings."
-msgstr "サイトのトップページ用ランディング (ヒーロー・特徴・最新記事・CTA)。表示設定に関わらずトップページで最優先されます。"
+msgstr "サイトのトップページ用ランディング (ヒーロー、特徴、最新記事、CTA)。表示設定に関わらずトップページで最優先されます。"
 
 #: includes/class-pts-admin.php
 msgid "Home"
@@ -832,7 +930,7 @@ msgid ""
 "automatically when Single is enabled; selectable per post as a custom "
 "template."
 msgstr ""
-"右にサイドバーパーツを配置した2カラムの投稿テンプレート。Single を有効にすると自動で含まれ、投稿ごとにカスタムテンプレートとして選択できます。"
+"右にサイドバーパーツを配置した2カラムの投稿テンプレート。「個別投稿」を有効にすると自動で含まれ、投稿ごとにカスタムテンプレートとして選択できます。"
 
 #: includes/class-pts-admin.php
 msgid "Page"
@@ -851,19 +949,18 @@ msgid ""
 "Two-column page with the sidebar part on the right. Included automatically "
 "when Page is enabled; selectable per page as a custom template."
 msgstr ""
-"右にサイドバーパーツを配置した2カラムの固定ページテンプレート。Page "
-"を有効にすると自動で含まれ、ページごとにカスタムテンプレートとして選択できます。"
+"右にサイドバーパーツを配置した2カラムの固定ページテンプレート。「固定ページ」を有効にすると自動で含まれ、ページごとにカスタムテンプレートとして選択できます。"
 
 #: includes/class-pts-admin.php
 msgid "LP Page (Blank Canvas)"
-msgstr "LP ページ (ヘッダー・フッターなし)"
+msgstr "LP ページ (ヘッダー、フッターなし)"
 
 #: includes/class-pts-admin.php
 msgid ""
 "No header or footer — a full canvas for landing pages built from the LP "
 "parts. Selectable per page as a custom template."
 msgstr ""
-"ヘッダー・フッターなしの白紙キャンバス。LP パーツを並べてランディングページを作る用途に。ページごとにカスタムテンプレートとして選択できます。"
+"ヘッダー、フッターなしの白紙キャンバス。LP パーツを並べてランディングページを作る用途に。ページごとにカスタムテンプレートとして選択できます。"
 
 #: includes/class-pts-admin.php
 msgid "Singular"
@@ -871,7 +968,7 @@ msgstr "シングル"
 
 #: includes/class-pts-admin.php
 msgid "Fallback for single posts, pages, and custom post types."
-msgstr "投稿・固定ページ・カスタム投稿タイプの共通フォールバック。"
+msgstr "投稿、固定ページ、カスタム投稿タイプの共通フォールバック。"
 
 #: includes/class-pts-admin.php
 msgid "Archive"
@@ -879,7 +976,7 @@ msgstr "アーカイブ"
 
 #: includes/class-pts-admin.php
 msgid "Category, tag, author, and date archive listings."
-msgstr "カテゴリー・タグ・著者・日付などのアーカイブ一覧。"
+msgstr "カテゴリー、タグ、著者、日付などのアーカイブ一覧。"
 
 #: includes/class-pts-admin.php
 msgid "Search"
@@ -953,7 +1050,7 @@ msgid ""
 "default column layout above; always generated when post/page templates are "
 "enabled so you can switch layouts later."
 msgstr ""
-"ウィジェットや補足コンテンツ用のサイドバー。上のデフォルトカラムレイアウトと連動します。投稿/固定ページテンプレートを有効にした場合は常に生成され、生成後もレイアウト切り替えが可能です。"
+"ウィジェットや補足コンテンツ用のサイドバー。上のデフォルトカラムレイアウトと連動します。投稿と固定ページのテンプレートを有効にした場合は常に生成され、生成後もレイアウト切り替えが可能です。"
 
 #: includes/class-pts-admin.php
 msgid "Comments"
@@ -969,7 +1066,7 @@ msgstr "投稿メタ"
 
 #: includes/class-pts-admin.php
 msgid "Post date, author, categories, and similar metadata."
-msgstr "投稿日・著者・カテゴリーなどのメタ情報。"
+msgstr "投稿日、著者、カテゴリーなどのメタ情報。"
 
 #: includes/class-pts-admin.php
 msgid "Post Navigation"
@@ -985,7 +1082,7 @@ msgstr "投稿ループ"
 
 #: includes/class-pts-admin.php
 msgid "Reusable post list with pagination, for custom templates and pages."
-msgstr "ページネーション付きの投稿一覧。カスタムテンプレートや固定ページで再利用できます。"
+msgstr "ページ送り付きの投稿一覧。カスタムテンプレートや固定ページで再利用できます。"
 
 #: includes/class-pts-admin.php
 msgid "Call to Action"
@@ -993,7 +1090,7 @@ msgstr "CTA (行動喚起)"
 
 #: includes/class-pts-admin.php
 msgid "Reusable call-to-action band with heading, text, and a button."
-msgstr "見出し・テキスト・ボタンで構成する再利用可能な CTA セクション。"
+msgstr "見出し、テキスト、ボタンで構成する再利用可能な CTA セクション。"
 
 #: includes/class-pts-admin.php
 msgid "Hero (Full-width Image)"
@@ -1003,11 +1100,11 @@ msgstr "ヒーロー (全幅画像)"
 msgid ""
 "Full-viewport cover hero with a background image and centered headline, "
 "text, and buttons."
-msgstr "背景画像付きの全画面 Cover ヒーロー。見出し・テキスト・ボタンは中央配置です。"
+msgstr "背景画像付きの全画面ヒーロー。見出し、テキスト、ボタンは中央に配置します。"
 
 #: includes/class-pts-admin.php
 msgid "Hero (Edge to Edge)"
-msgstr "ヒーロー (エッジ to エッジ)"
+msgstr "ヒーロー (全幅)"
 
 #: includes/class-pts-admin.php
 msgid ""
@@ -1024,11 +1121,11 @@ msgid ""
 "Hero with multiple background images that crossfade smoothly using an ease-"
 "in-out transition. Add or remove images in the slides group."
 msgstr ""
-"複数の背景画像が ease-in-out で滑らかに切り替わるヒーロー。slides グループ内の画像ブロックを追加・削除して調整できます。"
+"複数の背景画像が ease-in-out で滑らかに切り替わるヒーロー。slides グループ内の画像ブロックを追加、削除して調整できます。"
 
 #: includes/class-pts-admin.php
 msgid "Category Featured + 3 Links"
-msgstr "カテゴリー注目 + 3リンク"
+msgstr "注目カテゴリーと3件のリンク"
 
 #: includes/class-pts-admin.php
 msgid ""
@@ -1038,7 +1135,7 @@ msgstr "選択したカテゴリーの最新注目投稿1件と、同カテゴ�
 
 #: includes/class-pts-admin.php
 msgid "Selected Post + Page"
-msgstr "選択した投稿 + 固定ページ"
+msgstr "選択した投稿と固定ページ"
 
 #: includes/class-pts-admin.php
 msgid ""
@@ -1084,7 +1181,7 @@ msgstr "ヘッダー (3分割)"
 
 #: includes/class-pts-admin.php
 msgid "Three-zone header: navigation, centered site title, and a button."
-msgstr "ナビゲーション・中央のサイトタイトル・ボタンの3ゾーン構成ヘッダー。"
+msgstr "ナビゲーション、中央のサイトタイトル、ボタンの3ゾーン構成ヘッダー。"
 
 #: includes/class-pts-admin.php
 msgid "Footer (Minimal)"
@@ -1100,7 +1197,7 @@ msgstr "フッター (メニュー付き)"
 
 #: includes/class-pts-admin.php
 msgid "Footer with site title, navigation, and copyright."
-msgstr "サイトタイトル・ナビゲーション・コピーライトを配置したフッター。"
+msgstr "サイトタイトル、ナビゲーション、コピーライトを配置したフッター。"
 
 #: includes/class-pts-admin.php
 msgid "Footer (Social)"
@@ -1116,7 +1213,7 @@ msgstr "フッター (メガ)"
 
 #: includes/class-pts-admin.php
 msgid "Four-column footer with links, resources, contact, and a bottom bar."
-msgstr "リンク・リソース・連絡先の4カラムと下部バーで構成するフッター。"
+msgstr "リンク、リソース、連絡先の4カラムと下部バーで構成するフッター。"
 
 #: includes/class-pts-admin.php
 msgid "Footer (CTA)"
@@ -1132,7 +1229,7 @@ msgstr "サイドバー (ブログ)"
 
 #: includes/class-pts-admin.php
 msgid "Blog sidebar with search, recent posts, categories, and archives."
-msgstr "検索・最新記事・カテゴリー・アーカイブを備えたブログ用サイドバー。"
+msgstr "検索、最新記事、カテゴリー、アーカイブを備えたブログ用サイドバー。"
 
 #: includes/class-pts-admin.php
 msgid "Sidebar (CTA)"
@@ -1148,7 +1245,7 @@ msgstr "投稿ループ (グリッド)"
 
 #: includes/class-pts-admin.php
 msgid "Three-column post grid with featured images and pagination."
-msgstr "アイキャッチ付き3カラムの投稿グリッド。ページネーション付き。"
+msgstr "アイキャッチ画像付き3カラムの投稿グリッド。ページ送り付き。"
 
 #: includes/class-pts-admin.php
 msgid "Post Loop (Compact)"
@@ -1156,7 +1253,7 @@ msgstr "投稿ループ (コンパクト)"
 
 #: includes/class-pts-admin.php
 msgid "Compact date and title list, ideal for news updates."
-msgstr "日付とタイトルだけのコンパクトな一覧。お知らせ・新着情報向け。"
+msgstr "日付とタイトルだけのコンパクトな一覧。お知らせ、新着情報向け。"
 
 #: includes/class-pts-admin.php
 msgid "Archive Header"
@@ -1172,7 +1269,7 @@ msgstr "ページヘッダー"
 
 #: includes/class-pts-admin.php
 msgid "Centered page title band for posts and pages."
-msgstr "投稿・固定ページ用の中央揃えタイトル帯。"
+msgstr "投稿、固定ページ用の中央揃えタイトル帯。"
 
 #: includes/class-pts-admin.php
 msgid "Author Box"
@@ -1180,7 +1277,7 @@ msgstr "著者ボックス"
 
 #: includes/class-pts-admin.php
 msgid "Author avatar, name, and biography for single posts."
-msgstr "投稿ページ用の著者アバター・名前・プロフィール。"
+msgstr "投稿ページ用の著者アバター、名前、プロフィール。"
 
 #: includes/class-pts-admin.php
 msgid "Related Posts"
@@ -1205,7 +1302,7 @@ msgstr "LP ファーストビュー"
 #: includes/class-pts-admin.php
 msgid ""
 "Catch copy, sub copy, and two CTA buttons for the top of a landing page."
-msgstr "LP 冒頭用のキャッチコピー・サブコピー・CTA ボタン2つのセット。"
+msgstr "LP 冒頭用のキャッチコピー、サブコピー、CTA ボタン2つのセット。"
 
 #: includes/class-pts-admin.php
 msgid "LP Problems Checklist"
@@ -1217,7 +1314,7 @@ msgstr "「こんなお悩みはありませんか ?」見出しとチェック�
 
 #: includes/class-pts-admin.php
 msgid "LP Empathy"
-msgstr "LP 共感・問題提起"
+msgstr "LP 共感、問題提起"
 
 #: includes/class-pts-admin.php
 msgid "Empathy section warning about leaving problems unresolved."
@@ -1245,7 +1342,7 @@ msgstr "LP 実績数値"
 
 #: includes/class-pts-admin.php
 msgid "Big numbers band: track record, satisfaction, retention."
-msgstr "支援実績・満足度・継続率などを大きな数字で見せる帯。"
+msgstr "支援実績、満足度、継続率などを大きな数字で見せる帯。"
 
 #: includes/class-pts-admin.php
 msgid "LP Customer Voices"
@@ -1333,7 +1430,7 @@ msgstr "LP 会社概要"
 
 #: includes/class-pts-admin.php
 msgid "Company overview table: name, address, founding, business."
-msgstr "会社名・所在地・設立・事業内容の会社概要テーブル。"
+msgstr "会社名、所在地、設立、事業内容の会社概要テーブル。"
 
 #: includes/class-pts-admin.php
 msgid "LP Access"
@@ -1341,7 +1438,7 @@ msgstr "LP アクセス"
 
 #: includes/class-pts-admin.php
 msgid "Address, station access, business hours, and a map placeholder."
-msgstr "住所・最寄り駅・受付時間と地図プレースホルダー。"
+msgstr "住所、最寄り駅、受付時間と地図プレースホルダー。"
 
 #: includes/class-pts-admin.php
 msgid "LP News"
@@ -1357,7 +1454,7 @@ msgstr "LP CV エリア"
 
 #: includes/class-pts-admin.php
 msgid "Closing conversion area with phone number, hours, and buttons."
-msgstr "電話番号・受付時間・ボタンを備えた締めのコンバージョンエリア。"
+msgstr "電話番号、受付時間、ボタンを備えた締めのコンバージョンエリア。"
 
 #: includes/class-pts-admin.php
 msgid "Product Hero"
@@ -1365,7 +1462,7 @@ msgstr "商品 LP ファーストビュー"
 
 #: includes/class-pts-admin.php
 msgid "Ranking badge, product name, price, and an add-to-cart button."
-msgstr "ランキングバッジ・商品名・価格・カートボタンのセット。"
+msgstr "ランキングバッジ、商品名、価格、カートボタンのセット。"
 
 #: includes/class-pts-admin.php
 msgid "Product Trust Badges"
@@ -1373,7 +1470,7 @@ msgstr "商品 LP 安心バッジ"
 
 #: includes/class-pts-admin.php
 msgid "Free shipping, next-day delivery, domestic production, gift wrapping."
-msgstr "送料無料・あす楽・国内生産・ギフト対応の4バッジ帯。"
+msgstr "送料無料、あす楽、国内生産、ギフト対応の4バッジ帯。"
 
 #: includes/class-pts-admin.php
 msgid "Product Ranking Awards"
@@ -1413,7 +1510,7 @@ msgstr "商品 LP 価格訴求"
 
 #: includes/class-pts-admin.php
 msgid "Regular price with strikethrough, special price, discount and points."
-msgstr "通常価格の打ち消し表示と特別価格・割引率・ポイント訴求。"
+msgstr "通常価格の打ち消し表示と特別価格、割引率、ポイント訴求。"
 
 #: includes/class-pts-admin.php
 msgid "Product Selling Points"
@@ -1421,7 +1518,7 @@ msgstr "商品 LP こだわりポイント"
 
 #: includes/class-pts-admin.php
 msgid "POINT 01-03 sections highlighting product quality."
-msgstr "商品の品質を伝える POINT 01〜03のセクション。"
+msgstr "商品の品質を伝える POINT 01から03のセクション。"
 
 #: includes/class-pts-admin.php
 msgid "Product Usage Steps"
@@ -1437,7 +1534,7 @@ msgstr "商品 LP おすすめシーン"
 
 #: includes/class-pts-admin.php
 msgid "Checklist of recommended users and gift occasions."
-msgstr "おすすめの方・ギフトシーンのチェックリスト。"
+msgstr "おすすめの方、ギフトシーンのチェックリスト。"
 
 #: includes/class-pts-admin.php
 msgid "Product Variations"
@@ -1445,7 +1542,7 @@ msgstr "商品 LP バリエーション"
 
 #: includes/class-pts-admin.php
 msgid "Color and size variation table."
-msgstr "カラー・サイズ展開の一覧表。"
+msgstr "カラー、サイズ展開の一覧表。"
 
 #: includes/class-pts-admin.php
 msgid "Product Set Contents"
@@ -1461,7 +1558,7 @@ msgstr "商品 LP 商品仕様"
 
 #: includes/class-pts-admin.php
 msgid "Specification table: name, size, material, country of origin."
-msgstr "品名・サイズ・素材・原産国などの仕様テーブル。"
+msgstr "品名、サイズ、素材、原産国などの仕様テーブル。"
 
 #: includes/class-pts-admin.php
 msgid "Product Reviews"
@@ -1469,7 +1566,7 @@ msgstr "商品 LP レビュー"
 
 #: includes/class-pts-admin.php
 msgid "Star rating, review count, and three customer reviews."
-msgstr "星評価・レビュー件数とお客様レビュー3件。"
+msgstr "星評価、レビュー件数とお客様レビュー3件。"
 
 #: includes/class-pts-admin.php
 msgid "Product Story"
@@ -1485,23 +1582,23 @@ msgstr "商品 LP ギフト対応"
 
 #: includes/class-pts-admin.php
 msgid "Wrapping, noshi, and message card support details."
-msgstr "ラッピング・のし・メッセージカード対応の案内。"
+msgstr "ラッピング、のし、メッセージカード対応の案内。"
 
 #: includes/class-pts-admin.php
 msgid "Product Shipping Info"
-msgstr "商品 LP 配送・送料"
+msgstr "商品 LP 配送、送料"
 
 #: includes/class-pts-admin.php
 msgid "Shipping fee, carriers, delivery time, and same-day options table."
-msgstr "送料・配送方法・お届け目安・あす楽対応のテーブル。"
+msgstr "送料、配送方法、お届け目安、あす楽対応のテーブル。"
 
 #: includes/class-pts-admin.php
 msgid "Product Returns Policy"
-msgstr "商品 LP 返品・交換"
+msgstr "商品 LP 返品、交換"
 
 #: includes/class-pts-admin.php
 msgid "Conditions for returns and exchanges."
-msgstr "返品・交換の条件案内。"
+msgstr "返品、交換の条件案内。"
 
 #: includes/class-pts-admin.php
 msgid "Product Purchase Notes"
@@ -1517,7 +1614,7 @@ msgstr "商品 LP 購入エリア"
 
 #: includes/class-pts-admin.php
 msgid "Closing purchase area with price, perks, and cart buttons."
-msgstr "価格・特典表記とカートボタンを備えた締めの購入エリア。"
+msgstr "価格、特典表記とカートボタンを備えた締めの購入エリア。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Section Header"
@@ -1557,7 +1654,7 @@ msgstr "レイアウト: 3カラムカード"
 
 #: includes/class-pts-admin.php
 msgid "Three cards with image, heading, and text."
-msgstr "画像・見出し・本文のカード3枚組。"
+msgstr "画像、見出し、本文で構成するカード3枚組。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Four Cards"
@@ -1573,7 +1670,7 @@ msgstr "レイアウト: 特徴リスト"
 
 #: includes/class-pts-admin.php
 msgid "Two-column checklist of features or benefits."
-msgstr "特徴・メリットを2カラムで並べるチェックリスト。"
+msgstr "特徴、メリットを2カラムで並べるチェックリスト。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Gallery"
@@ -1581,7 +1678,7 @@ msgstr "レイアウト: ギャラリー"
 
 #: includes/class-pts-admin.php
 msgid "Six image placeholders in a three-column grid."
-msgstr "3カラム×2段の画像プレースホルダー6枚。"
+msgstr "3カラム、2段構成の画像プレースホルダー6枚。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Full-width Image"
@@ -1593,7 +1690,7 @@ msgstr "画面幅いっぱいに広がる画像プレースホルダー1枚。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Timeline"
-msgstr "レイアウト: 沿革・年表"
+msgstr "レイアウト: 沿革、年表"
 
 #: includes/class-pts-admin.php
 msgid "Company history table with years and events."
@@ -1605,7 +1702,7 @@ msgstr "レイアウト: チーム紹介"
 
 #: includes/class-pts-admin.php
 msgid "Three member profiles with photo, name, and role."
-msgstr "写真・名前・役職のメンバー紹介3名分。"
+msgstr "写真、名前、役職のメンバー紹介3名分。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Logos"
@@ -1613,7 +1710,7 @@ msgstr "レイアウト: ロゴ一覧"
 
 #: includes/class-pts-admin.php
 msgid "Row of client or partner logo placeholders."
-msgstr "取引先・掲載メディアなどのロゴプレースホルダー行。"
+msgstr "取引先、掲載メディアなどのロゴプレースホルダー行。"
 
 #: includes/class-pts-admin.php
 msgid "Layout: Stats"
@@ -1681,7 +1778,7 @@ msgstr "広いメイン本文と狭い補足カラムの2:1構成。"
 
 #: includes/class-pts-admin.php
 msgid "%1$s (%2$s) — %3$s"
-msgstr "%1$s (%2$s) — %3$s"
+msgstr "%1$s (%2$s) - %3$s"
 
 #: includes/class-pts-admin.php
 msgid "%1$s (%2$s)"
@@ -1693,7 +1790,7 @@ msgstr "ヒーローセクション"
 
 #: includes/class-pts-admin.php
 msgid "Large top banner with headline, intro text, and a primary button."
-msgstr "見出し・短い紹介文・メインボタン付きのページ上部バナー。"
+msgstr "見出し、短い紹介文、メインボタン付きのページ上部バナー。"
 
 #: includes/class-pts-admin.php
 msgid "Encourage visitors to contact you or take the next step."
@@ -1721,7 +1818,7 @@ msgstr "会社紹介セクション"
 
 #: includes/class-pts-admin.php
 msgid "Company or personal introduction in two columns."
-msgstr "2列レイアウトの会社・自己紹介。"
+msgstr "2列レイアウトの会社、自己紹介。"
 
 #: includes/class-pts-admin.php
 msgid "Text with Image"
@@ -1749,11 +1846,11 @@ msgstr "メンバー名と役職を3列で表示。"
 
 #: includes/class-pts-admin.php
 msgid "Stats"
-msgstr "実績・数字"
+msgstr "実績、数字"
 
 #: includes/class-pts-admin.php
 msgid "Key numbers (clients, support, experience, etc.)."
-msgstr "クライアント数・サポート・実績年数などの数字。"
+msgstr "クライアント数、サポート、実績年数などの数字。"
 
 #: includes/class-pts-admin.php
 msgid "Logo Cloud"
@@ -1793,7 +1890,7 @@ msgstr "お問い合わせ"
 
 #: includes/class-pts-admin.php
 msgid "Address, email, and space for a contact form."
-msgstr "住所・メール・お問い合わせフォーム用のスペース。"
+msgstr "住所、メール、お問い合わせフォーム用のスペース。"
 
 #: includes/class-pts-admin.php
 msgid "Newsletter"
@@ -1802,6 +1899,26 @@ msgstr "メールマガジン"
 #: includes/class-pts-admin.php
 msgid "Email signup call-to-action with subscribe button."
 msgstr "メール登録を促す CTA と登録ボタン。"
+
+#: includes/class-pts-admin.php
+msgid "Tabs"
+msgstr "タブ"
+
+#: includes/class-pts-admin.php
+msgid ""
+"Tabbed content using the WordPress 7.1 Tabs block (Overview / Details / "
+"FAQ)."
+msgstr "WordPress 7.1のタブブロックを使ったタブ切り替えコンテンツです (概要 / 詳細 / FAQ)。"
+
+#: includes/class-pts-admin.php
+msgid "Audio Playlist"
+msgstr "音声プレイリスト"
+
+#: includes/class-pts-admin.php
+msgid ""
+"Playlist block from WordPress 7.1. Add audio files from the Media Library "
+"after generating."
+msgstr "WordPress 7.1のプレイリストブロックです。生成後にメディアライブラリから音声ファイルを追加してください。"
 
 #: includes/class-pts-admin.php
 msgid "Full Features"
@@ -1829,7 +1946,7 @@ msgstr "プロフェッショナルブログ"
 msgid ""
 "A publishing-focused setup with search, comments, archives, pagination, and "
 "content template parts."
-msgstr "検索、コメント、アーカイブ、ページネーション、コンテンツテンプレートパーツを備えた公開向け構成です。"
+msgstr "検索、コメント、アーカイブ、ページ送り、コンテンツテンプレートパーツを備えた公開向け構成です。"
 
 #: includes/class-pts-admin.php
 msgid "Core Performance & Security"
@@ -1865,7 +1982,7 @@ msgstr "ポートフォリオ / エージェンシー"
 msgid ""
 "A presentation-oriented preset for studios and freelancers with page "
 "templates, galleries, and branded polish."
-msgstr "スタジオ・フリーランス向けに、ページテンプレート、ギャラリー、ブランド感のある仕上げを備えたプレゼン重視プリセットです。"
+msgstr "スタジオ、フリーランス向けに、ページテンプレート、ギャラリー、ブランド感のある仕上げを備えたプレゼン重視プリセットです。"
 
 #: includes/class-pts-admin.php
 msgid "E-Commerce Ready"
@@ -1930,7 +2047,7 @@ msgstr "テーマスラッグ"
 msgid ""
 "Folder name under wp-content/themes/ (lowercase letters, numbers, hyphens "
 "only). Cannot be changed easily later."
-msgstr "wp-content/themes/ 内のフォルダー名 (半角英小文字・数字・ハイフンのみ)。後から変更しづらいので慎重に。"
+msgstr "wp-content/themes/ 内のフォルダー名 (半角英小文字、数字、ハイフンのみ)。後から変更しづらいので慎重に。"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Author"
@@ -1988,11 +2105,11 @@ msgid ""
 "always generated when menus, widgets, or page templates are enabled so you "
 "can switch layouts later."
 msgstr ""
-"サイドバー用ウィジェットエリア。上のデフォルトカラムレイアウトと連動します。メニュー・ウィジェット・固定ページテンプレートを有効にした場合は常に生成され、生成後もレイアウト切り替えが可能です。"
+"サイドバー用ウィジェットエリア。上のデフォルトカラムレイアウトと連動します。メニュー、ウィジェット、固定ページテンプレートを有効にした場合は常に生成され、生成後もレイアウト切り替えが可能です。"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template for displaying comments"
-msgstr "コメント一覧と投稿フォームを表示するためのテンプレートです。"
+msgstr "コメント一覧と投稿フォームを表示するためのテンプレートです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom search form template"
@@ -2004,7 +2121,7 @@ msgstr "埋め込み投稿用のカスタム表示"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Singular Templates"
-msgstr "個別投稿・固定ページ"
+msgstr "個別投稿、固定ページ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template for single blog posts"
@@ -2024,7 +2141,7 @@ msgstr "メディア添付ページ用テンプレート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Specialized template for image attachments"
-msgstr "画像アタッチメント専用の表示用テンプレートです。"
+msgstr "画像アタッチメント専用の表示用テンプレートです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Specialized template for video attachments"
@@ -2036,7 +2153,7 @@ msgstr "音声アタッチメント専用の表示用テンプレート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template for the privacy policy page"
-msgstr "プライバシーポリシーページ用のテンプレートです。"
+msgstr "プライバシーポリシーページ用のテンプレートです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Page Templates"
@@ -2046,17 +2163,18 @@ msgstr "カスタムページテンプレート"
 msgid ""
 "Full-width layout without sidebars. Included automatically when Page is "
 "enabled; selectable per page as a custom template."
-msgstr "サイドバーなしの全幅レイアウト。Page を有効にすると自動で含まれ、固定ページごとにカスタムテンプレートとして選択できます。"
+msgstr "サイドバーなしの全幅レイアウト。「固定ページ」を有効にすると自動で含まれ、固定ページごとにカスタムテンプレートとして選択できます。"
 
 #: includes/class-pts-classic-definitions.php
 msgid ""
 "Content-only layout without sidebars. Included automatically when Page is "
 "enabled; selectable per page as a custom template."
-msgstr "サイドバーなしのコンテンツ専用レイアウト。Page を有効にすると自動で含まれ、固定ページごとにカスタムテンプレートとして選択できます。"
+msgstr ""
+"サイドバーなしのコンテンツ専用レイアウト。「固定ページ」を有効にすると自動で含まれ、固定ページごとにカスタムテンプレートとして選択できます。"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Archive Templates"
-msgstr "アーカイブ・一覧ページ"
+msgstr "アーカイブ、一覧ページ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "General archive (categories, tags, dates)"
@@ -2084,7 +2202,7 @@ msgstr "日付ベースのアーカイブ用テンプレート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template for paginated archive results"
-msgstr "アーカイブの2ページ目以降を表示するためのテンプレートです。"
+msgstr "アーカイブの2ページ目以降を表示するためのテンプレートです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template Parts"
@@ -2092,23 +2210,23 @@ msgstr "テンプレートパーツ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "The primary loop content template"
-msgstr "メインループで使用される基本的な記事表示用パーツです。"
+msgstr "メインループで使用される基本的な記事表示用パーツです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Content template for single posts"
-msgstr "個別投稿の本文を表示するためのパーツです。"
+msgstr "個別投稿の本文を表示するためのパーツです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Content template for pages"
-msgstr "固定ページの本文を表示するためのパーツです。"
+msgstr "固定ページの本文を表示するためのパーツです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Content template for search results"
-msgstr "検索結果一覧での記事表示用パーツです。"
+msgstr "検索結果一覧での記事表示用パーツです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Template for when no results are found"
-msgstr "検索結果がなかった際などに表示するパーツです。"
+msgstr "検索結果がなかった際などに表示するパーツです"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Other Templates"
@@ -2140,7 +2258,7 @@ msgstr "title タグ (最新 SEO 必須)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Optimized title management for better SEO"
-msgstr "WordPress 側で title タグを自動管理し、SEO を最適化します。"
+msgstr "WordPress 側で title タグを自動管理し、SEO を最適化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Featured Images (Post Thumbnails)"
@@ -2148,15 +2266,15 @@ msgstr "アイキャッチ画像 (投稿サムネイル)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable post thumbnail support for posts and pages"
-msgstr "投稿や固定ページでアイキャッチ画像 (サムネイル) を有効にします。"
+msgstr "投稿や固定ページでアイキャッチ画像 (サムネイル) を有効にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "HTML5 Support (Search form, Comment form, etc.)"
-msgstr "HTML5 サポート (検索フォーム、コメントフォームなど)"
+msgstr "HTML5サポート (検索フォーム、コメントフォームなど)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Output semantic HTML5 for forms and lists"
-msgstr "検索フォームやコメント欄などの出力を最新の HTML5 形式に変換します。"
+msgstr "検索フォームやコメント欄などの出力を最新の HTML5形式に変換します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Automatic Feed Links"
@@ -2164,7 +2282,7 @@ msgstr "自動フィードリンク"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Add RSS feed links to the document head"
-msgstr "投稿やコメントの RSS フィード用リンクを自動でヘッダーに追加します。"
+msgstr "投稿やコメントの RSS フィード用リンクを自動でヘッダーに追加します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Logo"
@@ -2172,7 +2290,7 @@ msgstr "カスタムロゴ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Allow logo uploads via the customizer"
-msgstr "外観テーマのカスタマイズ画面から独自のロゴをアップロード可能にします。"
+msgstr "カスタマイザーから独自のロゴをアップロードできるようにします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Header"
@@ -2180,7 +2298,7 @@ msgstr "カスタムヘッダー"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable custom header image management"
-msgstr "ヘッダー画像の設定機能を有効にします。"
+msgstr "ヘッダー画像の設定機能を有効にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Background"
@@ -2188,7 +2306,7 @@ msgstr "カスタム背景"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Support for custom background colors/images"
-msgstr "背景色や背景画像の設定機能を有効にします。"
+msgstr "背景色や背景画像の設定機能を有効にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Post Formats"
@@ -2204,7 +2322,7 @@ msgstr "スターターコンテンツ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Setup default content for new installations"
-msgstr "新規インストール時に初期コンテンツ (ページ、メニュー、ウィジェット等) を自動セットアップします。"
+msgstr "新規インストール時に初期コンテンツ (ページ、メニュー、ウィジェットなど) を自動セットアップします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "WooCommerce Support"
@@ -2212,7 +2330,7 @@ msgstr "WooCommerce サポート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Basic compatibility for the WooCommerce plugin"
-msgstr "EC プラグイン「WooCommerce」との基本的な互換性を確保します。"
+msgstr "EC プラグイン「WooCommerce」との基本的な互換性を確保します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Selective Refresh Widgets"
@@ -2220,7 +2338,7 @@ msgstr "ウィジェットの選択的リフレッシュ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable faster widget updating in customizer"
-msgstr "カスタマイザーでのウィジェット更新を高速化 (部分更新) します。"
+msgstr "カスタマイザーでのウィジェット更新を高速化 (部分更新) します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Navigation & Menus"
@@ -2232,7 +2350,7 @@ msgstr "ナビゲーションメニュー"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Support for custom menus via the dashboard"
-msgstr "管理画面から操作可能なカスタムメニュー機能を有効にします。"
+msgstr "管理画面から操作可能なカスタムメニュー機能を有効にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Multiple Menu Locations"
@@ -2240,7 +2358,7 @@ msgstr "複数のメニュー位置"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Register Primary, Footer, Mobile, and Social menus"
-msgstr "メイン、フッター、モバイル、ソーシャルの4つのメニュー位置を登録します。"
+msgstr "メイン、フッター、モバイル、ソーシャルの4つのメニュー位置を登録します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Widgets / Sidebar"
@@ -2248,7 +2366,7 @@ msgstr "ウィジェット / サイドバー"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable widget-ready sidebar areas"
-msgstr "サイドバーなどのウィジェットエリアを登録します。"
+msgstr "サイドバーなどのウィジェットエリアを登録します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Block Editor (Gutenberg) Support"
@@ -2256,15 +2374,15 @@ msgstr "ブロックエディター (Gutenberg) サポート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable comprehensive design controls like link color and borders"
-msgstr "リンク色、ボーダー、マージン、パディングなどの包括的なデザイン制御を有効化します。"
+msgstr "リンク色、ボーダー、マージン、パディングなどの包括的なデザイン制御を有効化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Wide Alignment Support"
-msgstr "幅広・全幅配置のサポート"
+msgstr "幅広配置と全幅配置のサポート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable wide and full-width block alignments"
-msgstr "ブロックエディターで「幅広」「全幅」の設定を可能にします。"
+msgstr "ブロックエディターで「幅広」「全幅」の設定を可能にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Core Block Styles"
@@ -2272,7 +2390,7 @@ msgstr "コアブロックの標準スタイル"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Include standard WordPress block styles"
-msgstr "WordPress 標準のブロック用スタイルをフロントエンドに読み込みます。"
+msgstr "WordPress 標準のブロック用スタイルをフロントエンドに読み込みます"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Responsive Embeds"
@@ -2280,7 +2398,7 @@ msgstr "レスポンシブ埋め込み"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Ensure embedded content scales correctly"
-msgstr "動画などの埋め込みコンテンツを画面幅に合わせて自動調整します。"
+msgstr "動画などの埋め込みコンテンツを画面幅に合わせて自動調整します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Editor Styles"
@@ -2288,7 +2406,7 @@ msgstr "エディター用スタイル"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Reflect theme styles within the block editor"
-msgstr "管理画面のエディター上でもテーマと同じスタイルを反映させます。"
+msgstr "管理画面のエディター上でもテーマと同じスタイルを反映させます"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Color Palette"
@@ -2296,7 +2414,7 @@ msgstr "カスタムカラーパレット"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Define a specific set of colors for the block editor"
-msgstr "ブロックエディターで選択できる色のセットを独自に定義します。"
+msgstr "ブロックエディターで選択できる色のセットを独自に定義します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Custom Colors"
@@ -2304,7 +2422,7 @@ msgstr "カスタム色の無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Restrict colors to theme presets only"
-msgstr "ユーザーがカラーパレット以外の独自の色を選択できないように制限します。"
+msgstr "ユーザーがカラーパレット以外の独自の色を選択できないように制限します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Editor Gradient Presets"
@@ -2312,7 +2430,7 @@ msgstr "エディターのグラデーションのプリセット"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Define custom gradients for blocks"
-msgstr "ブロックエディターで使用する独自のグラデーションセットを定義します。"
+msgstr "ブロックエディターで使用する独自のグラデーションセットを定義します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Custom Gradients"
@@ -2320,7 +2438,7 @@ msgstr "カスタムグラデーションの無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Restrict gradients to theme presets only"
-msgstr "ユーザーが独自のグラデーションを作成できないようにし、テーマ提供のものに制限します。"
+msgstr "ユーザーが独自のグラデーションを作成できないようにし、テーマ提供のものに制限します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Font Sizes"
@@ -2328,7 +2446,7 @@ msgstr "カスタムフォントサイズ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Register specific font sizes for text-based blocks"
-msgstr "ブロックエディターで使用するフォントサイズの選択肢を登録します。"
+msgstr "ブロックエディターで使用するフォントサイズの選択肢を登録します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Custom Font Sizes"
@@ -2336,7 +2454,7 @@ msgstr "カスタムフォントサイズの無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Restrict font sizes to theme presets only"
-msgstr "ユーザーがプリセット以外の独自のフォントサイズを入力できないように制限します。"
+msgstr "ユーザーがプリセット以外の独自のフォントサイズを入力できないように制限します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Line Height"
@@ -2344,7 +2462,7 @@ msgstr "カスタム行間設定"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable line height control in the editor"
-msgstr "ブロックエディターでの行間 (line-height) 制御を有効にします。"
+msgstr "ブロックエディターでの行間 (line-height) 制御を有効にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Spacing Controls"
@@ -2352,7 +2470,7 @@ msgstr "カスタム余白制御"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable margin and padding controls for blocks"
-msgstr "ブロックの余白 (マージン、パディング) をエディターから調整可能にします。"
+msgstr "ブロックの余白 (マージン、パディング) をエディターから調整可能にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Units"
@@ -2360,7 +2478,7 @@ msgstr "カスタム単位設定"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Register specific CSS units for block sizes"
-msgstr "ブロックのサイズ指定に使用できる CSS 単位 (rem, em, vh 等) を制限・追加します。"
+msgstr "ブロックのサイズ指定に使用できる CSS 単位 (rem、em、vh など) を登録します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Link Color Control"
@@ -2388,6 +2506,18 @@ msgid "Register spacing size presets for the block editor (WordPress 6.6+)."
 msgstr "ブロックエディター用のスペーシングサイズプリセットを登録します (WordPress 6.6以降)。"
 
 #: includes/class-pts-classic-definitions.php
+msgid "SVG Icon Collection"
+msgstr "SVG アイコンコレクション"
+
+#: includes/class-pts-classic-definitions.php
+msgid ""
+"Register theme SVG icons with wp_register_icon_collection() for the Icon "
+"block (WordPress 7.1+)."
+msgstr ""
+"wp_register_icon_collection () でテーマの SVG アイコンを登録し、アイコンブロックで使います (WordPress "
+"7.1以降)。"
+
+#: includes/class-pts-classic-definitions.php
 msgid "Disable Default Layout Styles"
 msgstr "デフォルトのレイアウトスタイルを無効化"
 
@@ -2411,7 +2541,7 @@ msgstr "グローバルスタイル (インライン CSS) の除去"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove the default bloat of block-based inline CSS"
-msgstr "ブロックベースのテーマがデフォルトで出力する膨大なインライン CSS を削除し、軽量化します。"
+msgstr "ブロックベースのテーマがデフォルトで出力する膨大なインライン CSS を削除し、軽量化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Cleanup & Optimization"
@@ -2423,7 +2553,7 @@ msgstr "ヘッダーのクリーンアップ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove RSD, WLW, and shortlinks from the head"
-msgstr "RSD, WLW, 短縮 URL など、不要なタグをヘッダーから削除します。"
+msgstr "RSD、WLW、短縮 URL を HTML の head から削除します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove WordPress Version (Security)"
@@ -2431,7 +2561,7 @@ msgstr "WordPress バージョン表示を削除 (セキュリティ)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Hide version information for better security"
-msgstr "セキュリティ対策として、ソースコード内の WP バージョン情報を隠します。"
+msgstr "セキュリティ対策として、ソースコード内の WordPress のバージョン情報を隠します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable Admin-only SVG Uploads"
@@ -2447,15 +2577,15 @@ msgstr "抜粋の長さのカスタマイズ (50語)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Adjust post excerpt length to 50 words"
-msgstr "記事一覧などで表示される「抜粋」の長さを50語に調整します。"
+msgstr "記事一覧などで表示される「抜粋」の長さを50語に調整します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Emojis (Speed)"
-msgstr "絵文字機能の停止"
+msgstr "絵文字機能を無効化 (高速化)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove unnecessary emoji script and styles"
-msgstr "不要な絵文字用スクリプトとスタイルを読み込まないようにして高速化します。"
+msgstr "不要な絵文字用スクリプトとスタイルを読み込まないようにして高速化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Load Block CSS On Demand"
@@ -2469,11 +2599,11 @@ msgstr "ページで使われたブロックのスタイルだけを読み込み
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Block Library CSS"
-msgstr "ブロックライブラリ CSS を停止"
+msgstr "ブロックライブラリ CSS を無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Option to remove the default block styles"
-msgstr "WordPress 標準のブロック用スタイル (フロントエンド) を停止します。"
+msgstr "WordPress 標準のブロックスタイルを削除できます"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove jQuery Migrate"
@@ -2481,7 +2611,7 @@ msgstr "jQuery Migrate を削除"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Stop loading the legacy migration script"
-msgstr "古いライブラリとの互換用スクリプト jQuery Migrate の読み込みを停止し、パフォーマンスを改善します。"
+msgstr "従来の移行スクリプトの読み込みを停止します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Heartbeat API"
@@ -2489,7 +2619,7 @@ msgstr "Heartbeat API を無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Reduce server load by limiting background pulses"
-msgstr "管理画面のバックグラウンド通信 (Heartbeat) を制限し、サーバー負荷を軽減します。"
+msgstr "管理画面のバックグラウンド通信 (Heartbeat) を制限し、サーバー負荷を軽減します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Lazy Load Settings"
@@ -2497,7 +2627,7 @@ msgstr "遅延読み込み設定"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Optimization settings for native image lazy loading"
-msgstr "WordPress 標準の画像の遅延読み込み (Lazy Load) を最適化します。"
+msgstr "WordPress 標準の画像の遅延読み込み (Lazy Load) を最適化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable WebP Support"
@@ -2505,7 +2635,15 @@ msgstr "WebP サポートを有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Allow WebP image uploads and automatic quality adjustment"
-msgstr "WebP 形式の画像のアップロードを許可し、自動的に品質調整 (最適化) を行います。"
+msgstr "WebP 形式の画像のアップロードを許可し、自動的に品質調整 (最適化) を行います"
+
+#: includes/class-pts-classic-definitions.php
+msgid "Enable AVIF Support"
+msgstr "AVIF 対応を有効化"
+
+#: includes/class-pts-classic-definitions.php
+msgid "Allow AVIF image uploads for the WordPress 7.1 media pipeline."
+msgstr "WordPress 7.1のメディア処理向けに AVIF 画像のアップロードを許可します。"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable WebM Support"
@@ -2513,7 +2651,7 @@ msgstr "WebM サポートを有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Allow WebM video uploads to the media library"
-msgstr "WebM 形式の動画をメディアライブラリにアップロードできるようにします。"
+msgstr "WebM 形式の動画をメディアライブラリにアップロードできるようにします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Limit Post Revisions"
@@ -2521,7 +2659,7 @@ msgstr "投稿リビジョンの制限"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Restrict the number of revisions to keep for each post"
-msgstr "各投稿で保持するリビジョンの数を5件に制限し、データベースをクリーンに保ちます。"
+msgstr "各投稿で保持するリビジョン数を制限します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Global Content Width"
@@ -2529,7 +2667,7 @@ msgstr "グローバルなコンテンツ幅の設定"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Define a standard maximum width for embedded content"
-msgstr "埋め込みコンテンツなどの標準的な最大幅をテーマレベルで定義します ($content_width)。"
+msgstr "埋め込みコンテンツなどの標準的な最大幅をテーマレベルで定義します ($content_width)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Advanced Functions"
@@ -2537,11 +2675,11 @@ msgstr "高度な独自関数"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Numeric Pagination"
-msgstr "数字付きページネーション"
+msgstr "数字付きページ送り"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Add a numeric pagination function for archives"
-msgstr "アーカイブページで利用可能な、公式推奨の数字付きページネーション関数を追加します。"
+msgstr "アーカイブ用の数字付きページ送り関数を追加します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Breadcrumbs Template"
@@ -2549,7 +2687,7 @@ msgstr "パンくずリストの雛形"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Include a foundation for breadcrumb navigation"
-msgstr "SEO に有効なパンくずリストを表示するための関数を追加します。"
+msgstr "SEO に有効なパンくずリストを表示するための関数を追加します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Threaded Comments Support"
@@ -2557,7 +2695,7 @@ msgstr "スレッドコメントのサポート"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Automatically load scripts for reply-to functionality"
-msgstr "返信機能 (コメントの階層化) に必要なスクリプトを自動的に読み込みます。"
+msgstr "返信機能 (コメントの階層化) に必要なスクリプトを自動的に読み込みます"
 
 #: includes/class-pts-classic-definitions.php
 msgid "SCSS Sources (assets/scss)"
@@ -2567,8 +2705,7 @@ msgstr "SCSS ソース (assets/scss)"
 msgid ""
 "Editable SCSS partials mirroring style.css, plus a package.json with sass "
 "build scripts"
-msgstr ""
-"style.css と同内容の編集可能な SCSS パーシャルと、sass ビルドスクリプト付きの package.json を生成します。"
+msgstr "style.css と同内容の編集可能な SCSS パーシャルと、sass ビルドスクリプト付きの package.json を生成します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Automatic Updates & Security"
@@ -2580,7 +2717,7 @@ msgstr "マイナーアップデートの自動更新を有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Automatically apply minor security releases"
-msgstr "セキュリティ修正を含むマイナーアップデートを自動で適用します。"
+msgstr "セキュリティ修正を含むマイナーアップデートを自動で適用します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable Major Core Auto-updates"
@@ -2588,7 +2725,7 @@ msgstr "メジャーアップデートの自動更新を有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Opt-in for major version auto-updates"
-msgstr "メジャーバージョンアップを自動で適用するように設定します。"
+msgstr "メジャーバージョンアップを自動で適用するように設定します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable Plugin Auto-updates"
@@ -2596,7 +2733,7 @@ msgstr "プラグインの自動更新を有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Keep all plugins updated automatically"
-msgstr "インストールされているすべてのプラグインを自動更新します。"
+msgstr "インストールされているすべてのプラグインを自動更新します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Enable Theme Auto-updates"
@@ -2604,7 +2741,7 @@ msgstr "テーマの自動更新を有効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Keep all themes updated automatically"
-msgstr "すべてのテーマを自動更新するように設定します。"
+msgstr "すべてのテーマを自動更新するように設定します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable XML-RPC (Security)"
@@ -2612,7 +2749,7 @@ msgstr "XML-RPC を無効化 (セキュリティ)"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable XML-RPC to prevent brute force attacks"
-msgstr "悪意のあるアクセスを防ぐため、旧式の API である XML-RPC を無効化します。"
+msgstr "悪意のあるアクセスを防ぐため、旧式の API である XML-RPC を無効化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Limit public REST user endpoints"
@@ -2624,7 +2761,7 @@ msgstr "REST API 全体をブロックせず、公開ユーザー一覧エンド
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable Theme/Plugin File Editor"
-msgstr "テーマ / プラグインファイルエディターを無効化"
+msgstr "テーマとプラグインのファイルエディターを無効化"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable the dashboard file editor for security"
@@ -2640,7 +2777,7 @@ msgstr "ログインページのクレジット変更"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Link the login logo to your site and change its title"
-msgstr "ログイン画面のロゴのリンク先を自サイトのトップページに変更し、タイトルも自サイト名にします。"
+msgstr "ログイン画面のロゴのリンク先を自サイトのトップページに変更し、タイトルも自サイト名にします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Hide Admin Bar for Customers"
@@ -2648,7 +2785,7 @@ msgstr "管理者以外への管理バーの非表示"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Disable the admin bar for non-administrator users"
-msgstr "管理者権限を持たないユーザーに対して、フロントエンドでの管理バーの表示を無効化します。"
+msgstr "管理者権限を持たないユーザーに対して、フロントエンドでの管理バーの表示を無効化します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Admin Footer Branding"
@@ -2656,7 +2793,7 @@ msgstr "管理画面フッターのブランディング"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Add your custom brand text to the admin footer area"
-msgstr "管理画面の最下部 (フッター) に独自のブランドテキストやリンクを表示します。"
+msgstr "管理画面の最下部 (フッター) に独自のブランドテキストやリンクを表示します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Custom Login Style"
@@ -2664,7 +2801,7 @@ msgstr "カスタムログインスタイル"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Branding for the WordPress login screen"
-msgstr "ログイン画面のデザインをテーマに合わせてカスタマイズします。"
+msgstr "ログイン画面のデザインをテーマに合わせてカスタマイズします"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Dashboard Cleanup"
@@ -2672,7 +2809,7 @@ msgstr "ダッシュボードのクリーンアップ"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Remove unused dashboard widgets for a cleaner UI"
-msgstr "不要なダッシュボードウィジェットを非表示にし、管理画面をスッキリさせます。"
+msgstr "不要なダッシュボードウィジェットを非表示にし、管理画面をスッキリさせます"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Search Results Limit"
@@ -2680,11 +2817,19 @@ msgstr "検索結果の件数制限"
 
 #: includes/class-pts-classic-definitions.php
 msgid "Control the number of results per search page"
-msgstr "検索結果ページに表示する投稿の件数を独自に制限します。"
+msgstr "検索結果ページに表示する投稿の件数を独自に制限します"
 
 #: includes/class-pts-classic-definitions.php
 msgid "%1$s — %2$s"
-msgstr "%1$s — %2$s"
+msgstr "%1$s - %2$s"
+
+#: includes/class-pts-theme-icons.php
+msgid "Bundled icon file is missing: %s"
+msgstr "同梱アイコンファイルが見つかりません: %s"
+
+#: includes/class-pts-theme-icons.php
+msgid "Could not copy icon file: %s"
+msgstr "アイコンファイルをコピーできませんでした: %s"
 
 #: includes/class-pts-vendor-assets.php
 msgid "Bundled vendor file is missing: %s"
@@ -2698,14 +2843,14 @@ msgstr "vendor ファイルをコピーできませんでした: %s"
 msgid ""
 "Picot Theme Seeder requires WordPress %1$s or later. This site is running "
 "%2$s."
-msgstr "Picot Theme Seeder は WordPress %1$s 以降が必要です。このサイトは %2$s を実行しています。"
+msgstr "Picot Theme Seeder は WordPress %1$s以降が必要です。このサイトは%2$sを実行しています。"
 
 #~ msgid ""
 #~ "Sets the initial layout for generated templates. Sidebar parts and per-post "
 #~ "“With Sidebar” templates are still included so you can switch layouts later "
 #~ "in the Site Editor or per post/page."
 #~ msgstr ""
-#~ "生成テンプレートの初期レイアウトを設定します。サイドバーパーツと投稿・固定ページごとの「サイドバー付き」テンプレートも含まれるため、生成後にサイトエディターや投稿/固定ページ単位でレイアウトを切り替えられます。"
+#~ "生成テンプレートの初期レイアウトを設定します。サイドバーパーツと投稿、固定ページごとの「サイドバー付き」テンプレートも含まれるため、生成後にサイトエディターや投稿と固定ページ単位でレイアウトを切り替えられます。"
 
 #~ msgid "Widget area for the sidebar"
 #~ msgstr "サイドバーのウィジェットエリア"

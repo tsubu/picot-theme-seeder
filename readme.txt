@@ -5,7 +5,7 @@ Tags: theme, block theme, classic theme, fse, generator
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,13 +27,14 @@ Users can configure theme information, presets, templates, patterns, theme.json 
 * Flexible output: Write directly to the themes directory (default) or download a ZIP file.
 * Japanese-ready admin UI: Translation files included for the plugin settings screen.
 * WordPress 7.0 or later theme APIs: Block themes can include border radius presets and form element styles in theme.json. Classic themes can opt into on-demand block CSS, link color, border controls, and editor spacing presets.
+* WordPress 7.1 theme APIs: Block themes can set custom viewport breakpoints, responsive heading sizes, button/link interaction states, current navigation styles, and heading text shadows in theme.json. Both theme types can register an SVG icon collection for the Icon block. Classic themes can opt into AVIF uploads. Block patterns include Tabs and Playlist.
 
 = Block Theme Wizard =
 
 1. Basic information: Theme name, slug, author, and description.
 2. Presets: Apply a recommended selection of templates, parts, and patterns.
 3. Features: Choose templates, template parts, block patterns, and generation options (theme.json, style variations, SCSS sources).
-4. Theme JSON: Layout widths, brand colors, typography settings, plus WordPress 7.0 or later options (border radius presets, form element styles).
+4. Theme JSON: Layout widths, brand colors, typography settings, WordPress 7.0 or later options (border radius presets, form element styles), and WordPress 7.1 options (viewport breakpoints, responsive headings, interaction states, current navigation styles).
 5. Preview: Review selected items before generating.
 6. Output: Install to wp-content/themes/ or download ZIP.
 
@@ -109,6 +110,12 @@ No. If a folder with the same slug already exists under wp-content/themes/, gene
 
 == Changelog ==
 
+= 1.1.0 =
+* WordPress 7.1: Block themes can generate custom viewport breakpoints, responsive heading sizes, button/link focus and active states, current navigation item styles, and optional heading text shadows in theme.json.
+* WordPress 7.1: Generated themes can register an SVG icon collection (check, arrow, star) for the Icon block.
+* WordPress 7.1: New Tabs and Playlist block patterns, Query Loop exclude-current on related posts, and AVIF upload support for classic themes.
+* Theme JSON settings now include background gradient, min width, and block visibility controls.
+
 = 1.0.0 =
 * Initial release: Block and Classic theme generators in one plugin (WordPress 7.0 or later).
 * Block themes: presets, templates, parts, patterns, and theme.json generation (including border radius presets and form element styles).
@@ -117,6 +124,9 @@ No. If a folder with the same slug already exists under wp-content/themes/, gene
 * Japanese translation for the admin interface.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds WordPress 7.1 theme.json options, SVG icon collections, Tabs and Playlist patterns, and AVIF support for classic themes.
 
 = 1.0.0 =
 Initial release.

@@ -100,6 +100,12 @@ class Picotse_Classic_Generator
         if (is_wp_error($vendor_result)) {
             return $vendor_result;
         }
+        if (isset($selection['features.icon-collection']) && $selection['features.icon-collection']) {
+            $icons_result = Picotse_Theme_Icons::copy_to_theme($theme_dir);
+            if (is_wp_error($icons_result)) {
+                return $icons_result;
+            }
+        }
         $result = $this->write_file($theme_dir . '/assets/js/animate-init.js', Picotse_Animejs::get_init_js());
         if (is_wp_error($result)) {
             return $result;
@@ -357,6 +363,10 @@ class Picotse_Classic_Generator
         $functions_content .= "endif;\n";
         $functions_content .= "add_action('after_setup_theme', '{$func_prefix}_setup');\n\n";
 
+        if (isset($selection['features.icon-collection']) && $selection['features.icon-collection']) {
+            $functions_content .= Picotse_Theme_Icons::get_register_php($theme_slug, $theme_name, $func_prefix) . "\n";
+        }
+
         if (isset($selection['features.menus']) && $selection['features.menus']) {
             $functions_content .= "/**\n * Auto-assign primary menu when no location is set.\n */\n";
             $functions_content .= "if (!function_exists('{$func_prefix}_assign_primary_menu')) :\n";
@@ -531,6 +541,9 @@ class Picotse_Classic_Generator
         }
         if (isset($selection['features.webp-support']) && $selection['features.webp-support']) {
             $mime_types_to_add['webp'] = 'image/webp';
+        }
+        if (isset($selection['features.avif-support']) && $selection['features.avif-support']) {
+            $mime_types_to_add['avif'] = 'image/avif';
         }
         if (isset($selection['features.webm-support']) && $selection['features.webm-support']) {
             $mime_types_to_add['webm'] = 'video/webm';

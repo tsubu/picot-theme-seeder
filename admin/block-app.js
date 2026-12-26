@@ -251,6 +251,7 @@ window.picotseInitBlock = function () {
             syncLayoutModeFromSidebar();
 
             $form.find('.bts-themejson-cb').prop('checked', true);
+            $form.find('input[name="params[themeJson][picotse][headingTextShadow]"]').prop('checked', false);
             $form.find('input[name="selection[templates.index]"]').prop('checked', true);
             updatePreview();
         }

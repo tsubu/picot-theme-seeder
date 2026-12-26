@@ -47,6 +47,10 @@ class Picotse_Block_Theme_JSON
             );
         }
 
+        if (! empty($picotse['customViewports'])) {
+            $theme_json['settings']['viewport'] = $this->get_viewport_settings($params);
+        }
+
         $layout = Picotse_Layout_Settings::parse(array('params' => $params));
 
         $theme_json['settings'] = array_replace_recursive(
@@ -113,6 +117,45 @@ class Picotse_Block_Theme_JSON
                                     'background' => 'var(--wp--preset--color--secondary)',
                                     'text'       => '#ffffff',
                                 ),
+                            ),
+                        ),
+                    ),
+                )
+            );
+        }
+
+        if (! empty($picotse['interactionStates'])) {
+            $theme_json['styles'] = array_replace_recursive(
+                $theme_json['styles'],
+                $this->get_interaction_state_styles()
+            );
+        }
+
+        if (! empty($picotse['navigationCurrent'])) {
+            if (! isset($theme_json['styles']['blocks']) || ! is_array($theme_json['styles']['blocks'])) {
+                $theme_json['styles']['blocks'] = array();
+            }
+            $theme_json['styles']['blocks'] = array_replace_recursive(
+                $theme_json['styles']['blocks'],
+                $this->get_navigation_current_styles()
+            );
+        }
+
+        if (! empty($picotse['responsiveHeadings'])) {
+            $theme_json['styles'] = array_replace_recursive(
+                $theme_json['styles'],
+                $this->get_responsive_heading_styles()
+            );
+        }
+
+        if (! empty($picotse['headingTextShadow'])) {
+            $theme_json['styles'] = array_replace_recursive(
+                $theme_json['styles'],
+                array(
+                    'elements' => array(
+                        'heading' => array(
+                            'typography' => array(
+                                'textShadow' => '0 1px 1px rgba(0, 0, 0, 0.08)',
                             ),
                         ),
                     ),
@@ -212,6 +255,143 @@ class Picotse_Block_Theme_JSON
         return array(
             'select'    => $shared,
             'textInput' => $shared,
+        );
+    }
+
+    /**
+     * Viewport breakpoints written to settings.viewport (WordPress 7.1+).
+     *
+     * @param array<string, mixed> $params Wizard params.
+     * @return array<string, string>
+     */
+    private function get_viewport_settings($params)
+    {
+        $defaults = array(
+            'mobile' => '480px',
+            'tablet' => '782px',
+        );
+
+        $raw = array();
+        if (isset($params['themeJson']['viewport']) && is_array($params['themeJson']['viewport'])) {
+            $raw = $params['themeJson']['viewport'];
+        }
+
+        $clean = array();
+        foreach ($defaults as $key => $default) {
+            $value = isset($raw[ $key ]) ? trim((string) $raw[ $key ]) : '';
+            $clean[ $key ] = preg_match('/^\d+(\.\d+)?(px|em|rem)$/', $value) ? $value : $default;
+        }
+
+        return $clean;
+    }
+
+    /**
+     * Hover / focus / active styles for buttons and links (WordPress 7.1+).
+     *
+     * @return array<string, mixed>
+     */
+    private function get_interaction_state_styles()
+    {
+        $button_active = array(
+            'color' => array(
+                'background' => 'var(--wp--preset--color--secondary)',
+                'text'       => '#ffffff',
+            ),
+        );
+
+        $focus_ring = array(
+            'outline' => array(
+                'color'  => 'var(--wp--preset--color--secondary)',
+                'offset' => '2px',
+                'style'  => 'solid',
+                'width'  => '2px',
+            ),
+        );
+
+        return array(
+            'elements' => array(
+                'link'   => array(
+                    ':focus'         => array(
+                        'color' => array(
+                            'text' => 'var(--wp--preset--color--secondary)',
+                        ),
+                    ),
+                    ':focus-visible' => $focus_ring,
+                    ':active'        => array(
+                        'color' => array(
+                            'text' => 'var(--wp--preset--color--secondary)',
+                        ),
+                    ),
+                ),
+                'button' => array(
+                    ':focus'         => $button_active,
+                    ':focus-visible' => array_replace_recursive($button_active, $focus_ring),
+                    ':active'        => $button_active,
+                ),
+            ),
+            'blocks'   => array(
+                'core/button' => array(
+                    ':hover'         => $button_active,
+                    ':focus'         => $button_active,
+                    ':focus-visible' => array_replace_recursive($button_active, $focus_ring),
+                    ':active'        => $button_active,
+                ),
+            ),
+        );
+    }
+
+    /**
+     * Current-item styles for Navigation Link blocks (WordPress 7.1+).
+     *
+     * @return array<string, mixed>
+     */
+    private function get_navigation_current_styles()
+    {
+        return array(
+            'core/navigation-link' => array(
+                '-current' => array(
+                    'color'      => array(
+                        'text' => 'var(--wp--preset--color--primary)',
+                    ),
+                    'typography' => array(
+                        'fontWeight' => '700',
+                    ),
+                ),
+            ),
+        );
+    }
+
+    /**
+     * Smaller heading sizes on mobile viewports (WordPress 7.1+).
+     *
+     * @return array<string, mixed>
+     */
+    private function get_responsive_heading_styles()
+    {
+        return array(
+            'elements' => array(
+                'h1' => array(
+                    '@mobile' => array(
+                        'typography' => array(
+                            'fontSize' => '2rem',
+                        ),
+                    ),
+                ),
+                'h2' => array(
+                    '@mobile' => array(
+                        'typography' => array(
+                            'fontSize' => '1.625rem',
+                        ),
+                    ),
+                ),
+                'h3' => array(
+                    '@mobile' => array(
+                        'typography' => array(
+                            'fontSize' => '1.375rem',
+                        ),
+                    ),
+                ),
+            ),
         );
     }
 

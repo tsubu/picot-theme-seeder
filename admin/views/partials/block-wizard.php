@@ -60,6 +60,8 @@ if (!defined('ABSPATH')) {
                             <label><input type="checkbox" class="bts-selection-cb" name="selection[features.generateParts]" value="1" checked> <?php esc_html_e('Generate Parts', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-selection-cb" name="selection[features.generateScss]" value="1" checked> <?php esc_html_e('Generate SCSS sources (assets/scss + package.json)', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-selection-cb" name="selection[features.generateStyleVariations]" value="1" checked> <?php esc_html_e('Generate Style Variations (styles/ — Dark, Natural, Vivid)', 'picot-theme-seeder'); ?></label><br>
+                            <label><input type="checkbox" class="bts-selection-cb" name="selection[features.registerIconCollection]" value="1" checked> <?php esc_html_e('Register SVG icon collection (WordPress 7.1+)', 'picot-theme-seeder'); ?></label><br>
+                            <p class="description"><?php esc_html_e('Adds check, arrow, and star icons via wp_register_icon_collection() for the Icon block.', 'picot-theme-seeder'); ?></p>
                         </div>
 
                         <?php include PICOTSE_PLUGIN_DIR . 'admin/views/partials/block-layout-mode-fields.php'; ?>
@@ -146,6 +148,7 @@ if (!defined('ABSPATH')) {
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][appearanceTools]" value="1" checked> <?php esc_html_e('Appearance Tools', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][background][backgroundImage]" value="1" checked> <?php esc_html_e('Background: Background Image', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][background][backgroundSize]" value="1" checked> <?php esc_html_e('Background: Size / Position / Repeat', 'picot-theme-seeder'); ?></label><br>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][background][gradient]" value="1" checked> <?php esc_html_e('Background: Gradient (WordPress 7.1+)', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][border][color]" value="1" checked> <?php esc_html_e('Border: Color', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][border][radius]" value="1" checked> <?php esc_html_e('Border: Radius', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][border][style]" value="1" checked> <?php esc_html_e('Border: Style', 'picot-theme-seeder'); ?></label><br>
@@ -153,8 +156,10 @@ if (!defined('ABSPATH')) {
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][dimensions][aspectRatio]" value="1" checked> <?php esc_html_e('Dimensions: Aspect Ratio', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][dimensions][height]" value="1" checked> <?php esc_html_e('Dimensions: Height', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][dimensions][minHeight]" value="1" checked> <?php esc_html_e('Dimensions: Min Height', 'picot-theme-seeder'); ?></label><br>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][dimensions][minWidth]" value="1" checked> <?php esc_html_e('Dimensions: Min Width (WordPress 7.1+)', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][dimensions][width]" value="1" checked> <?php esc_html_e('Dimensions: Width', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][position][sticky]" value="1" checked> <?php esc_html_e('Position: Sticky', 'picot-theme-seeder'); ?></label><br>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][blockVisibility][allowEditing]" value="1" checked> <?php esc_html_e('Block Visibility: Allow Editing (WordPress 7.1+)', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][shadow][defaultPresets]" value="1" checked> <?php esc_html_e('Shadow: Default Presets', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][spacing][blockGap]" value="1" checked> <?php esc_html_e('Spacing: Block Gap', 'picot-theme-seeder'); ?></label><br>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][settings][spacing][margin]" value="1" checked> <?php esc_html_e('Spacing: Margin', 'picot-theme-seeder'); ?></label><br>
@@ -200,6 +205,36 @@ if (!defined('ABSPATH')) {
                             <p class="description"><?php esc_html_e('Predefined border radius values in the editor (WordPress 6.9+).', 'picot-theme-seeder'); ?></p>
                             <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][formElementStyles]" value="1" checked> <?php esc_html_e('Form element styles (select & textInput)', 'picot-theme-seeder'); ?></label><br>
                             <p class="description"><?php esc_html_e('Default styles for select and text inputs via styles.elements (WordPress 6.9+).', 'picot-theme-seeder'); ?></p>
+                        </div>
+
+                        <h3><?php esc_html_e('WordPress 7.1+ (theme.json)', 'picot-theme-seeder'); ?></h3>
+                        <div>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][customViewports]" value="1" checked> <?php esc_html_e('Custom viewport breakpoints (settings.viewport)', 'picot-theme-seeder'); ?></label>
+                            <p class="description"><?php esc_html_e('Mobile and tablet breakpoints used by responsive block styles and block visibility (WordPress 7.1+).', 'picot-theme-seeder'); ?></p>
+                            <table class="form-table pts-viewport-table">
+                                <tr>
+                                    <th><label for="pts-viewport-mobile"><?php esc_html_e('Mobile breakpoint', 'picot-theme-seeder'); ?></label></th>
+                                    <td>
+                                        <input type="text" id="pts-viewport-mobile" name="params[themeJson][viewport][mobile]" value="480px" class="regular-text">
+                                        <p class="description"><?php esc_html_e('Max width for the mobile viewport. Use px, em, or rem (default 480px).', 'picot-theme-seeder'); ?></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th><label for="pts-viewport-tablet"><?php esc_html_e('Tablet breakpoint', 'picot-theme-seeder'); ?></label></th>
+                                    <td>
+                                        <input type="text" id="pts-viewport-tablet" name="params[themeJson][viewport][tablet]" value="782px" class="regular-text">
+                                        <p class="description"><?php esc_html_e('Max width for the tablet viewport. Must be larger than mobile (default 782px).', 'picot-theme-seeder'); ?></p>
+                                    </td>
+                                </tr>
+                            </table>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][responsiveHeadings]" value="1" checked> <?php esc_html_e('Responsive heading sizes (@mobile)', 'picot-theme-seeder'); ?></label>
+                            <p class="description"><?php esc_html_e('Smaller H1–H3 font sizes on mobile via theme.json viewport styles, without custom CSS.', 'picot-theme-seeder'); ?></p>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][interactionStates]" value="1" checked> <?php esc_html_e('Button and link interaction states (:focus, :active)', 'picot-theme-seeder'); ?></label>
+                            <p class="description"><?php esc_html_e('Focus, focus-visible, and active styles for buttons and links in Global Styles (WordPress 7.1+).', 'picot-theme-seeder'); ?></p>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][navigationCurrent]" value="1" checked> <?php esc_html_e('Current navigation item styles', 'picot-theme-seeder'); ?></label>
+                            <p class="description"><?php esc_html_e('Highlight the current menu item through styles.blocks.core/navigation-link.-current.', 'picot-theme-seeder'); ?></p>
+                            <label><input type="checkbox" class="bts-themejson-cb" name="params[themeJson][picotse][headingTextShadow]" value="1"> <?php esc_html_e('Heading text shadow', 'picot-theme-seeder'); ?></label>
+                            <p class="description"><?php esc_html_e('Subtle text-shadow on headings via styles.typography.textShadow (theme.json only in 7.1).', 'picot-theme-seeder'); ?></p>
                         </div>
 
                         <h3><?php esc_html_e('Brand Colors', 'picot-theme-seeder'); ?></h3>

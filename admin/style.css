@@ -376,6 +376,15 @@
     width: 200px;
 }
 
+.pts-viewport-table {
+    margin: 8px 0 16px;
+    max-width: 720px;
+}
+
+.pts-viewport-table th {
+    width: 200px;
+}
+
 .cts-checkbox-section {
     margin-bottom: 20px;
 }

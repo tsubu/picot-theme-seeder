@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Picot Theme Seeder 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/tsubu/picot-theme-seeder/issues\n"
-"POT-Creation-Date: 2026-07-02 13:07+0900\n"
-"PO-Revision-Date: 2026-07-02 13:07+0900\n"
+"POT-Creation-Date: 2026-09-19 16:10+0900\n"
+"PO-Revision-Date: 2026-09-19 16:10+0900\n"
 "Last-Translator: PICOT\n"
 "Language-Team: PICOT\n"
 "MIME-Version: 1.0\n"
@@ -175,6 +175,16 @@ msgid "Generate Style Variations (styles/ — Dark, Natural, Vivid)"
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
+msgid "Register SVG icon collection (WordPress 7.1+)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Adds check, arrow, and star icons via wp_register_icon_collection() fo"
+"r the Icon block."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
 #: admin/views/partials/classic-wizard.php
 msgid "Templates"
 msgstr ""
@@ -292,6 +302,10 @@ msgid "Background: Size / Position / Repeat"
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
+msgid "Background: Gradient (WordPress 7.1+)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
 msgid "Border: Color"
 msgstr ""
 
@@ -320,11 +334,19 @@ msgid "Dimensions: Min Height"
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
+msgid "Dimensions: Min Width (WordPress 7.1+)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
 msgid "Dimensions: Width"
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
 msgid "Position: Sticky"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Block Visibility: Allow Editing (WordPress 7.1+)"
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
@@ -471,6 +493,78 @@ msgstr ""
 msgid ""
 "Default styles for select and text inputs via styles.elements (WordPre"
 "ss 6.9+)."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "WordPress 7.1+ (theme.json)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Custom viewport breakpoints (settings.viewport)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Mobile and tablet breakpoints used by responsive block styles and bloc"
+"k visibility (WordPress 7.1+)."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Mobile breakpoint"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Max width for the mobile viewport. Use px, em, or rem (default 480px)."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Tablet breakpoint"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Max width for the tablet viewport. Must be larger than mobile (default"
+" 782px)."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Responsive heading sizes (@mobile)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Smaller H1–H3 font sizes on mobile via theme.json viewport styles, wit"
+"hout custom CSS."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Button and link interaction states (:focus, :active)"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Focus, focus-visible, and active styles for buttons and links in Globa"
+"l Styles (WordPress 7.1+)."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Current navigation item styles"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Highlight the current menu item through styles.blocks.core/navigation-"
+"link.-current."
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid "Heading text shadow"
+msgstr ""
+
+#: admin/views/partials/block-wizard.php
+msgid ""
+"Subtle text-shadow on headings via styles.typography.textShadow (theme"
+".json only in 7.1)."
 msgstr ""
 
 #: admin/views/partials/block-wizard.php
@@ -1800,6 +1894,26 @@ msgid "Email signup call-to-action with subscribe button."
 msgstr ""
 
 #: includes/class-pts-admin.php
+msgid "Tabs"
+msgstr ""
+
+#: includes/class-pts-admin.php
+msgid ""
+"Tabbed content using the WordPress 7.1 Tabs block (Overview / Details "
+"/ FAQ)."
+msgstr ""
+
+#: includes/class-pts-admin.php
+msgid "Audio Playlist"
+msgstr ""
+
+#: includes/class-pts-admin.php
+msgid ""
+"Playlist block from WordPress 7.1. Add audio files from the Media Libr"
+"ary after generating."
+msgstr ""
+
+#: includes/class-pts-admin.php
 msgid "Full Features"
 msgstr ""
 
@@ -2385,6 +2499,16 @@ msgid "Register spacing size presets for the block editor (WordPress 6.6+)."
 msgstr ""
 
 #: includes/class-pts-classic-definitions.php
+msgid "SVG Icon Collection"
+msgstr ""
+
+#: includes/class-pts-classic-definitions.php
+msgid ""
+"Register theme SVG icons with wp_register_icon_collection() for the Ic"
+"on block (WordPress 7.1+)."
+msgstr ""
+
+#: includes/class-pts-classic-definitions.php
 msgid "Disable Default Layout Styles"
 msgstr ""
 
@@ -2502,6 +2626,14 @@ msgstr ""
 
 #: includes/class-pts-classic-definitions.php
 msgid "Allow WebP image uploads and automatic quality adjustment"
+msgstr ""
+
+#: includes/class-pts-classic-definitions.php
+msgid "Enable AVIF Support"
+msgstr ""
+
+#: includes/class-pts-classic-definitions.php
+msgid "Allow AVIF image uploads for the WordPress 7.1 media pipeline."
 msgstr ""
 
 #: includes/class-pts-classic-definitions.php
@@ -2680,6 +2812,14 @@ msgstr ""
 
 #: includes/class-pts-classic-definitions.php
 msgid "%1$s — %2$s"
+msgstr ""
+
+#: includes/class-pts-theme-icons.php
+msgid "Bundled icon file is missing: %s"
+msgstr ""
+
+#: includes/class-pts-theme-icons.php
+msgid "Could not copy icon file: %s"
 msgstr ""
 
 #: includes/class-pts-vendor-assets.php

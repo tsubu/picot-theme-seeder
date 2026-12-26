@@ -1132,6 +1132,18 @@ class Picotse_Admin
                 'name'        => __('Newsletter', 'picot-theme-seeder'),
                 'description' => __('Email signup call-to-action with subscribe button.', 'picot-theme-seeder'),
             ),
+            array(
+                'id'          => 'patterns.tabs',
+                'file'        => 'tabs.php',
+                'name'        => __('Tabs', 'picot-theme-seeder'),
+                'description' => __('Tabbed content using the WordPress 7.1 Tabs block (Overview / Details / FAQ).', 'picot-theme-seeder'),
+            ),
+            array(
+                'id'          => 'patterns.playlist',
+                'file'        => 'playlist.php',
+                'name'        => __('Audio Playlist', 'picot-theme-seeder'),
+                'description' => __('Playlist block from WordPress 7.1. Add audio files from the Media Library after generating.', 'picot-theme-seeder'),
+            ),
         );
 
         foreach ($items as &$item) {
@@ -1241,6 +1253,7 @@ class Picotse_Admin
                         'features.disable-heartbeat'            => true,
                         'features.lazy-load-adjust'             => true,
                         'features.webp-support'                 => true,
+                        'features.avif-support'                 => true,
                         'features.svg-support'                  => false,
                         'features.disable-xmlrpc'               => true,
                         'features.restrict-rest-api'            => false,
@@ -1311,6 +1324,7 @@ class Picotse_Admin
                         'features.link-color'               => true,
                         'features.border'                   => true,
                         'features.editor-spacing-sizes'     => true,
+                        'features.icon-collection'          => true,
                         'features.lazy-load-adjust'         => true,
                         'features.webp-support'             => true,
                         'features.scss-sources'             => true,
