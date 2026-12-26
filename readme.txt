@@ -4,7 +4,7 @@ Donate link: https://github.com/tsubu/picot-theme-seeder
 Tags: theme, block theme, classic theme, fse, generator
 Requires at least: 7.0
 Tested up to: 7.3
-Requires PHP: 8.3
+Requires PHP: 8.0
 Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -51,7 +51,7 @@ This plugin does not connect to external APIs or third-party services. All files
 
 == Installation ==
 
-1. Use WordPress 7.0 or later and PHP 8.3 or later.
+1. Use WordPress 7.0 or later and PHP 8.0 or later.
 2. Upload the picot-theme-seeder folder to the /wp-content/plugins/ directory, or install the plugin through the WordPress plugins screen.
 3. Activate the plugin through the Plugins menu in WordPress.
 4. Open Theme Seeder in the admin menu (dashicon: art).
@@ -68,7 +68,7 @@ WordPress 7.0 or later. The plugin does not load on older versions and shows an 
 
 = What PHP version is required? =
 
-PHP 8.3 or later.
+PHP 8.0 or later.
 
 = Is this a theme boilerplate, framework, or library? =
 

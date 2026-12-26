@@ -5,7 +5,7 @@
  * Description: Generate complete, ready-to-use Block (FSE) or Classic WordPress themes from a visual admin wizard.
  * Version: 1.1.0
  * Requires at least: 7.0
- * Requires PHP: 8.3
+ * Requires PHP: 8.0
  * Tested up to: 7.3
  * Author: PICOT
  * Author URI: https://picot.tokyo/aio/
