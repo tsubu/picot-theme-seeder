@@ -71,8 +71,8 @@ class Picotse_Screenshot
             imagestring($im, 5, 60, 845, $label, $dark);
         }
 
+        // The GdImage object is freed when $im goes out of scope (imagedestroy() is a no-op since PHP 8.0 and deprecated in 8.5).
         $result = imagepng($im, $path);
-        imagedestroy($im);
 
         return (bool) $result;
     }
