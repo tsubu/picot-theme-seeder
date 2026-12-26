@@ -5,7 +5,7 @@ Tags: theme, block theme, classic theme, fse, generator
 Requires at least: 7.0
 Tested up to: 7.3
 Requires PHP: 8.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,6 +110,11 @@ No. If a folder with the same slug already exists under wp-content/themes/, gene
 
 == Changelog ==
 
+= 1.1.1 =
+* Lowered the minimum PHP version to 8.0.
+* Tested up to WordPress 7.3.
+* Removed an imagedestroy() call that is deprecated in PHP 8.5.
+
 = 1.1.0 =
 * WordPress 7.1: Block themes can generate custom viewport breakpoints, responsive heading sizes, button/link focus and active states, current navigation item styles, and optional heading text shadows in theme.json.
 * WordPress 7.1: Generated themes can register an SVG icon collection (check, arrow, star) for the Icon block.
@@ -124,6 +129,9 @@ No. If a folder with the same slug already exists under wp-content/themes/, gene
 * Japanese translation for the admin interface.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Lowers the minimum PHP version to 8.0 and removes a PHP 8.5 deprecation notice.
 
 = 1.1.0 =
 Adds WordPress 7.1 theme.json options, SVG icon collections, Tabs and Playlist patterns, and AVIF support for classic themes.

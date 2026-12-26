@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Picot Theme Seeder
  * Description: Generate complete, ready-to-use Block (FSE) or Classic WordPress themes from a visual admin wizard.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires at least: 7.0
  * Requires PHP: 8.0
  * Tested up to: 7.3
@@ -19,7 +19,7 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
-define('PICOTSE_VERSION', '1.1.0');
+define('PICOTSE_VERSION', '1.1.1');
 define('PICOTSE_MIN_WP_VERSION', '7.0');
 define('PICOTSE_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('PICOTSE_PLUGIN_URL', plugin_dir_url(__FILE__));
